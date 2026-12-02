@@ -1,0 +1,29 @@
+# polyglot-contracts
+
+An Antigravity plugin that prevents silent cross-language and cross-runtime schema drift across JS, TypeScript, Rust, and SQL DDL — and lays the hexagonal foundation for automated schema codegen (`platonic-types`).
+
+## Why it exists
+
+In multi-runtime repositories (browser beacon JS, Rust/WASM Workers, SQLite/D1 SQL, TypeScript sites, and CLIs), unit tests on each side of a boundary pass happily even when the seam between them breaks:
+
+- Browser assets emit `hit.published` while backend structs parse `body["publishedAt"]` and SQL stores `published_at`.
+- Form validation limits, enum constraints, HTTP status codes, and `CHECK (...)` constraints drift silently across `schema.sql`, `migrations/*.sql`, Rust handlers, and TypeScript ports.
+
+## Bundled skills
+
+Both skills live in `skills/` so they load via progressive disclosure only when working across runtime boundaries or Rust service structure (rather than as always-on rules):
+
+- **`polyglot-contracts`** (`skills/polyglot-contracts/SKILL.md`): Pure domain parsers, cross-layer contract tests (wire/beacon tests + Form -> Worker -> DDL parity tests), and boundary hygiene checklists (trim at ingestion, fallback precedence, honest HTTP error mapping, DDL/migration parity).
+- **`rust-project-setup`** (`skills/rust-project-setup/SKILL.md`): Hexagonal Rust layout (domain core -> port traits -> edge adapters), explicit state machines & discriminated unions, uniform CORS/error response envelopes, and schema/migration discipline.
+
+## Installation
+
+This repository is symlinked into Antigravity's global plugins directory:
+
+```bash
+ln -s ~/dev/products/mbsi/polyglot-contracts ~/.gemini/config/plugins/polyglot-contracts
+```
+
+## Roadmap
+
+The next rung after enforcing these manual contract patterns is **`platonic-types`** — a canonical AST and deterministic codegen CLI (`~/dev/products/mbsi/platonic-types`) emitting Rust types/validators, TypeScript types/guards, SQLite/D1 DDL, and golden JSON test vectors with a CI drift gate.
