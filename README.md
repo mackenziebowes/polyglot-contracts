@@ -11,10 +11,11 @@ In multi-runtime repositories (browser beacon JS, Rust/WASM Workers, SQLite/D1 S
 
 ## Bundled skills
 
-Both skills live in `skills/` so they load via progressive disclosure only when working across runtime boundaries or Rust service structure (rather than as always-on rules):
+All three skills live in `skills/` so they load via progressive disclosure only when working across runtime boundaries, Rust service structure, or `.pt` contracts (rather than as always-on rules):
 
 - **`polyglot-contracts`** (`skills/polyglot-contracts/SKILL.md`): Pure domain parsers, cross-layer contract tests (wire/beacon tests + Form -> Worker -> DDL parity tests), and boundary hygiene checklists (trim at ingestion, fallback precedence, honest HTTP error mapping, DDL/migration parity).
 - **`rust-project-setup`** (`skills/rust-project-setup/SKILL.md`): Hexagonal Rust layout (domain core -> port traits -> edge adapters), explicit state machines & discriminated unions, uniform CORS/error response envelopes, and schema/migration discipline.
+- **`platonic-types`** (`skills/platonic-types/SKILL.md`): Author, compile, and drift-gate `.pt` contracts using the `platonic` CLI (`~/dev/products/mbsi/platonic-types`) with progressive-disclosure references for grammar, targets, and SQL migrations.
 
 ## Installation
 
@@ -24,6 +25,4 @@ This repository is symlinked into Antigravity's global plugins directory:
 ln -s ~/dev/products/mbsi/polyglot-contracts ~/.gemini/config/plugins/polyglot-contracts
 ```
 
-## Roadmap
-
-The next rung after enforcing these manual contract patterns is **`platonic-types`** — a canonical AST and deterministic codegen CLI (`~/dev/products/mbsi/platonic-types`) emitting Rust types/validators, TypeScript types/guards, SQLite/D1 DDL, and golden JSON test vectors with a CI drift gate.
+And the companion compiler binary lives at `~/dev/products/mbsi/platonic-types` (installed as `~/.local/bin/platonic`).

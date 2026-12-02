@@ -7,6 +7,8 @@ description: Cross-language and cross-runtime contract discipline for repositori
 
 Siloed unit tests pass even when the seam between runtimes is broken (for example, `hit.published` emitted by browser JS while Rust reads `body["publishedAt"]` and SQL stores `published_at`). Whenever a change crosses a runtime, serialization, or database boundary, enforce the three rules below.
 
+> If the repository already contains `.pt` contract files (or you are generating a new multi-runtime contract from scratch), also load the **`platonic-types`** skill so codegen and `platonic check` stay authoritative.
+
 ## 1. Pure Domain Parsers at the Center
 
 Keep request validation, string normalization, length bounds, and enum/union parsing in pure, dependency-free domain modules decoupled from HTTP, WASM, D1, or DOM SDKs:

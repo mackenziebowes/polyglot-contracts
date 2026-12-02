@@ -1,8 +1,8 @@
 {
   "name": "polyglot-contracts",
   "displayName": "Polyglot Contracts",
-  "description": "Prevent silent cross-language and cross-runtime schema drift (JS, TypeScript, Rust, SQL DDL) with boundary contract testing and hexagonal Rust project hygiene.",
-  "version": "0.1.0",
+  "description": "Prevent silent cross-language and cross-runtime schema drift (JS, TypeScript, Rust, SQL DDL) via boundary contract testing, hexagonal Rust hygiene, and platonic-types .pt codegen.",
+  "version": "0.2.0",
   "author": "Mackenzie Bowes (mackenzie@mackenziebowes.com)",
   "suggestedPrompts": [
     "Audit this repo's JS/TS, Rust, and SQL boundaries for silent field or constraint drift",
