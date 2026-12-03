@@ -1,0 +1,18 @@
+{
+  "name": "polyglot-contracts",
+  "owner": {
+    "name": "Mackenzie Bowes",
+    "email": "mackenzie@mackenziebowes.com"
+  },
+  "plugins": [
+    {
+      "name": "polyglot-contracts",
+      "source": "./",
+      "description": "Prevent silent cross-language and cross-runtime schema drift (JS, TypeScript, Rust, SQL DDL) via boundary contract testing, hexagonal Rust hygiene, and platonic-types .pt codegen.",
+      "version": "0.2.0",
+      "license": "MIT",
+      "homepage": "https://www.mackenziebowes.com/tools/polyglot-contracts",
+      "repository": "https://github.com/mackenziebowes/polyglot-contracts"
+    }
+  ]
+}

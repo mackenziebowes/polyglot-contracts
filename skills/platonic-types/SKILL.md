@@ -13,7 +13,7 @@ description: Author, evolve, and verify `.pt` polyglot data contracts using the 
 
 ## CLI Commands
 
-Invoke `platonic` directly (installed at `~/.local/bin/platonic`; fallback if missing from `PATH`: `cargo run --manifest-path ~/dev/products/mbsi/platonic-types/Cargo.toml -- <cmd>`):
+Invoke `platonic` directly (install with `cargo install --git https://github.com/mackenziebowes/polyglot-contracts` if missing from `PATH`):
 
 ```bash
 platonic grammar                       # Print compact .pt syntax (<800 tokens)

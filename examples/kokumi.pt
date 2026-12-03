@@ -1,0 +1,24 @@
+enum LeadKind {
+  consult
+  support
+  partnership
+}
+
+record LeadInput @table("leads") {
+  kind:    LeadKind
+  email:   email(<= 254) @trim
+  message: string(1..=4000) @trim
+  page?:   string(<= 512) @trim
+}
+
+record BeaconHit @table("beacon_hits") {
+  path:         string(1..=1024) @trim
+  published_at?: iso8601 @wire("publishedAt") @alias("published") @trim
+  referrer?:    string(<= 2048) @trim
+}
+
+union DeliveryState {
+  Pending { queued_at: iso8601 }
+  Sent    { message_id: string(1..=128) }
+  Failed  { reason: string(1..=512), retryable: bool }
+}

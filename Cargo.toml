@@ -1,0 +1,16 @@
+[package]
+name = "platonic-types"
+version = "0.2.0"
+edition = "2021"
+description = "Agent-native polyglot contract compiler (Rust, TypeScript, SQLite/D1, golden JSON test vectors)"
+license = "MIT"
+repository = "https://github.com/mackenziebowes/polyglot-contracts"
+homepage = "https://www.mackenziebowes.com/tools/polyglot-contracts"
+
+[lib]
+name = "platonic_types"
+path = "src/lib.rs"
+
+[[bin]]
+name = "platonic"
+path = "src/main.rs"

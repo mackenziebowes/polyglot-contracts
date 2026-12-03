@@ -1,12 +1,15 @@
 {
   "name": "polyglot-contracts",
   "displayName": "Polyglot Contracts",
-  "description": "Prevent silent cross-language and cross-runtime schema drift (JS, TypeScript, Rust, SQL DDL) via boundary contract testing, hexagonal Rust hygiene, and platonic-types .pt codegen.",
+  "description": "Types, once, regardless of language. Prevent cross-runtime drift via centralized .pt ADT codegen (platonic), hexagonal Rust hygiene, and boundary contract testing.",
   "version": "0.2.0",
   "author": "Mackenzie Bowes (mackenzie@mackenziebowes.com)",
+  "homepage": "https://www.mackenziebowes.com/tools/polyglot-contracts",
+  "repository": "https://github.com/mackenziebowes/polyglot-contracts",
+  "logo": "assets/logo.svg",
   "suggestedPrompts": [
+    "Author a .pt contract for our API and database boundary and emit targets with platonic",
     "Audit this repo's JS/TS, Rust, and SQL boundaries for silent field or constraint drift",
-    "Write a cross-layer contract test covering this form, API handler, and SQL schema",
     "Set up a hexagonal Rust layout with pure domain parsers and offline cargo tests"
   ]
 }

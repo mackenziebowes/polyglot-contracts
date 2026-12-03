@@ -1,0 +1,7 @@
+{
+  "name": "polyglot-contracts",
+  "version": "0.2.0",
+  "description": "Prevent silent cross-language and cross-runtime schema drift (JS, TypeScript, Rust, SQL DDL) via boundary contract testing, hexagonal Rust hygiene, and platonic-types .pt codegen.",
+  "license": "MIT",
+  "repository": "https://github.com/mackenziebowes/polyglot-contracts"
+}
